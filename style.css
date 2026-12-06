@@ -506,3 +506,4 @@
     .amenity-list{grid-template-columns:1fr 1fr;}
     .stat-row{gap:24px;flex-wrap:wrap;}
   }
+.reveal{opacity:1 !important;transform:none !important}
